@@ -1,0 +1,1 @@
+# malumotlar_tuzilmasi_4-mavzu
